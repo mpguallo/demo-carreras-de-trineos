@@ -1,0 +1,14 @@
+# Otros proyectos y configuración local de herramientas
+/Portafolio_Proyectos/
+/.claude/
+/.mcp.json
+
+# Compilados y temporales
+target/
+build/
+.dart_tool/
+__pycache__/
+*.pyc
+*.blend1
+*.log
+.env
